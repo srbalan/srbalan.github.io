@@ -1,3 +1,3 @@
 # srbalan.github.io
 
-Support page and privacy policy for the iPhone game Up Is a Lie.
+Support pages and privacy policies for the iPhone apps Up Is a Lie and Pouch: Baby Tracker.
